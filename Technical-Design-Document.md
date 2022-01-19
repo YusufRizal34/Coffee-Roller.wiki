@@ -3,7 +3,7 @@
 
 # Content version history
 | Ver | Author | Changes |
-|---|---|---|---|
+|---|---|---|
 |0.0|Diffran, Yusuf, Tiffan|Movement|
 |0.1|Tiffan|Score|
 |0.1|Rijal|Coin|
