@@ -72,38 +72,31 @@ Object pooling adalah metode yang digunakan untuk mereuse suatu objek yang akan 
 #### 3.2.2 Selected Implementation
 Object pooling akan digunakan karena lebih menghemat cost dari performance yang digunakan sehingga FPS yang didapatkan dapat maksimal.
 
-# 4 Technical Design
-## 4.1 Class Diagaram
-![](https://i.ibb.co/KNQZ357/Class-Diagram.jpg)
-
-## 4.2 Activity Diagram
-![](https://i.ibb.co/Hrm00Fn/Activity-Diagram.jpg)
-
-# 6 Reusable Codes
-## 6.1 PlatformTile Script
-### 6.1.1 Description
+# 4 Reusable Codes
+## 4.1 PlatformTile Script
+### 4.1.1 Description
 Script ini digunakan untuk mengimplementasikan konsep object pooling pada Ground Generator. Objek yang memiliki script tersebut akan dipanggil ke Ground Generator untuk spawn dengan melihat posisi start dan end dari objeknya.
 
-### 6.1.2 How to Use
+### 4.1.2 How to Use
 Bila ingin membuat track yang baru maka objek track, coin dan power up di atas track harus dimasukkan dalam coinContainer untuk coin dan buffContainer untuk power up.
 
-## 6.2 ObstacleScript
-### 6.2.1 Description
+## 4.2 ObstacleScript
+### 4.2.1 Description
 Script ini digunakan untuk mengimplementasikan event apa yang harus diekseskusi pada objek obstacle.
 
-### 6.2.2 How to Use
+### 4.2.2 How to Use
 Masukkan script Obstacle ke objek obstacle yang diinginkan.
 
-## 6.3 ShopItem Script
-### 6.3.1 Description
+## 4.3 ShopItem Script
+### 4.3.1 Description
 Script ini digunakan untuk membuat item pada shop dengan menentukan semua value yang ada.
 
-### 6.3.2 How to Use
+### 4.3.2 How to Use
 Buat objek scriptable object baru dari ShopItem. Kemudian edit semua komponen yang diinginkan.
 
-## 6.4 CharacterScript
-### 6.3.1 Description
+## 4.4 CharacterScript
+### 4.3.1 Description
 Script ini digunakan untuk membuat karakter baru dengan menentukan semua value yang ada.
 
-### 6.3.2 How to Use
+### 4.3.2 How to Use
 Masukkan script ini pada karakter dan edit value pada komponen yang diinginkan.
