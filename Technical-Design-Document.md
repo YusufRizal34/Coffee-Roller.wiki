@@ -79,31 +79,31 @@ Object pooling akan digunakan karena lebih menghemat cost dari performance yang 
 ## 4.1 Activity Diagaram
 ![](https://i.ibb.co/27VpzWp/Activity-Diagram-Coffee-Roller-drawio.png)
 
-# 4 Reusable Codes
-## 4.1 PlatformTile Script
-### 4.1.1 Description
+# 5 Reusable Codes
+## 5.1 PlatformTile Script
+### 5.1.1 Description
 Script ini digunakan untuk mengimplementasikan konsep object pooling pada Ground Generator. Objek yang memiliki script tersebut akan dipanggil ke Ground Generator untuk spawn dengan melihat posisi start dan end dari objeknya.
 
-### 4.1.2 How to Use
+### 5.1.2 How to Use
 Bila ingin membuat track yang baru maka objek track, coin dan power up di atas track harus dimasukkan dalam coinContainer untuk coin dan buffContainer untuk power up.
 
-## 4.2 ObstacleScript
-### 4.2.1 Description
+## 5.2 ObstacleScript
+### 5.2.1 Description
 Script ini digunakan untuk mengimplementasikan event apa yang harus diekseskusi pada objek obstacle.
 
-### 4.2.2 How to Use
+### 5.2.2 How to Use
 Masukkan script Obstacle ke objek obstacle yang diinginkan.
 
-## 4.3 ShopItem Script
-### 4.3.1 Description
+## 5.3 ShopItem Script
+### 5.3.1 Description
 Script ini digunakan untuk membuat item pada shop dengan menentukan semua value yang ada.
 
-### 4.3.2 How to Use
+### 5.3.2 How to Use
 Buat objek scriptable object baru dari ShopItem. Kemudian edit semua komponen yang diinginkan.
 
-## 4.4 CharacterScript
-### 4.3.1 Description
+## 5.4 CharacterScript
+### 5.3.1 Description
 Script ini digunakan untuk membuat karakter baru dengan menentukan semua value yang ada.
 
-### 4.3.2 How to Use
+### 5.3.2 How to Use
 Masukkan script ini pada karakter dan edit value pada komponen yang diinginkan.
