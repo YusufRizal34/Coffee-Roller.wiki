@@ -2,19 +2,19 @@
 ## [Coffee Roller]
 
 # Content version history
-| Time | Ver | Author | Changes |
+| Ver | Author | Changes |
 |---|---|---|---|
-|12-09-2020|0.0|Diffran, Yusuf, Tiffan|Movement|
-|12-09-2020|0.1|Tiffan|Score|
-|12-09-2020|0.1|Rijal|Coin|
-|12-09-2020|0.2|Diffran|Splash Screen|
-|12-09-2020|0.2|Rijal|Ground Generator|
-|12-09-2020|0.2|Yusuf|Shop|
-|12-09-2020|0.3|Yusuf|Ground Generator(Update)|
-|12-09-2020|0.3|Yusuf|Shop(Update)|
-|12-09-2020|0.3|Diffran|Curved Effect|
-|12-09-2020|0.4|Yusuf|Shop(Update)|
-|12-09-2020|0.5|Yusuf|Opening Transition|
+|0.0|Diffran, Yusuf, Tiffan|Movement|
+|0.1|Tiffan|Score|
+|0.1|Rijal|Coin|
+|0.2|Diffran|Splash Screen|
+|0.2|Rijal|Ground Generator|
+|0.2|Yusuf|Shop|
+|0.3|Yusuf|Ground Generator(Update)|
+|0.3|Yusuf|Shop(Update)|
+|0.3|Diffran|Curved Effect|
+|0.4|Yusuf|Shop(Update)|
+|0.5|Yusuf|Opening Transition|
 
 ## 1 Introduction
 Coffee Roller adalah sebuah game bergenre endless tunner dimana game menceritakan sebuah biji kopi yang tidak ingin digiling sehingga kabur menggelinding melintasi meja cafe yang berisi barang-barang yang harus dihindari.
