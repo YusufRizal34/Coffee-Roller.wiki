@@ -5,9 +5,16 @@
 | Time | Ver | Author | Changes |
 |---|---|---|---|
 |12-09-2020|0.0|Diffran, Yusuf, Tiffan|Movement|
-|12-09-2020|0.0|Rijal, Tiffan|Coin|
-|12-09-2020|0.0|Rijal|Score|
-|12-09-2020|0.1|Rijal, Tiffan|Coin|
+|12-09-2020|0.1|Tiffan|Score|
+|12-09-2020|0.1|Rijal|Coin|
+|12-09-2020|0.2|Diffran|Splash Screen|
+|12-09-2020|0.2|Rijal|Ground Generator|
+|12-09-2020|0.2|Yusuf|Shop|
+|12-09-2020|0.3|Yusuf|Ground Generator(Update)|
+|12-09-2020|0.3|Yusuf|Shop(Update)|
+|12-09-2020|0.3|Diffran|Curved Effect|
+|12-09-2020|0.4|Yusuf|Shop(Update)|
+|12-09-2020|0.5|Yusuf|Opening Transition|
 
 ## 1 Introduction
 Coffee Roller adalah sebuah game bergenre endless tunner dimana game menceritakan sebuah biji kopi yang tidak ingin digiling sehingga kabur menggelinding melintasi meja cafe yang berisi barang-barang yang harus dihindari.
@@ -52,17 +59,17 @@ Game ini dibuat menggunakan Unity3D game engine.
 |Programming Language|C#|
 
 # 3 Technical Feature
-## 3.1 Tap
+## 3.1 Movement
 Pada game, fitur ini adalah fitur paling basic dimana player dapat berlari sejauh mungkin/tanpa batas untuk mendapatkan currentcy berupa coin dan mendapatkan score sebanyak-banyaknya.
 #### 3.1.1	Implementation 1 – Gameobject Sphere
 Gameobject sphere ini berguna untuk menampung/parent asset 3D yang akan diperlihatkan dalam game sehingga sphere akan dibuat transparan. Objek ini akan berotasi dalam X Axis sehingga memiliki efek melaju dengan menonaktifkan rotasi Y dan Z dalam rigidbody.
 #### 3.1.2 Selected Implementation
 Gameobject Sphere akan digunakan sebagai parent untuk menampung asset 3D dengan efek transparan dengan memberikan efek rotasi ke X axis.
-## 3.1 Infinite Track Generator
+## 3.2 Infinite Track Generator
 Pada game, fitur ini berupa generator yang digunakan untuk memproduksi track sehingga player tidak akan jatuh.
-#### 3.1.1	Implementation 1 – Object Pooling
+#### 3.2.1	Implementation 1 – Object Pooling
 Object pooling adalah metode yang digunakan untuk mereuse suatu objek yang akan digunakan berulang-ulang dengan menonaktifkan objek ynag tidak dipakai dan akan diaktifkan kembali saat dipakai dengan tanpa mendestroy objek tersebut.
-#### 3.1.2 Selected Implementation
+#### 3.2.2 Selected Implementation
 Object pooling akan digunakan karena lebih menghemat cost dari performance yang digunakan sehingga FPS yang didapatkan dapat maksimal.
 
 # 4 Technical Design
