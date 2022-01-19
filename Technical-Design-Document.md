@@ -7,12 +7,15 @@
 |0.0|Diffran, Yusuf, Tiffan|Movement|
 |0.1|Tiffan|Score|
 |0.1|Rijal|Coin|
+|0.1|Yusuf|Game Manager|
+|0.1|Diffran|Game Over|
 |0.2|Diffran|Splash Screen|
 |0.2|Rijal|Ground Generator|
 |0.2|Yusuf|Shop|
 |0.3|Yusuf|Ground Generator(Update)|
 |0.3|Yusuf|Shop(Update)|
 |0.3|Diffran|Curved Effect|
+|0.3|Diffran|VFX|
 |0.4|Yusuf|Shop(Update)|
 |0.5|Yusuf|Opening Transition|
 
