@@ -76,7 +76,7 @@ Object pooling adalah metode yang digunakan untuk mereuse suatu objek yang akan 
 Object pooling akan digunakan karena lebih menghemat cost dari performance yang digunakan sehingga FPS yang didapatkan dapat maksimal.
 
 # 4 Technical Design
-## 4.1 Activity Diagaram
+## 4.1 Activity Diagram
 ![](https://i.ibb.co/27VpzWp/Activity-Diagram-Coffee-Roller-drawio.png)
 
 # 5 Reusable Codes
